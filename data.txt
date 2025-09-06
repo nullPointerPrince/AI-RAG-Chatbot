@@ -1,0 +1,3 @@
+Fixed deposit interest rate is 6.5% for amounts above ₹1 lakh.
+Savings account interest rate is 3.5% per annum.
+To reset your password, visit the bank's online portal and click "Forgot Password".
